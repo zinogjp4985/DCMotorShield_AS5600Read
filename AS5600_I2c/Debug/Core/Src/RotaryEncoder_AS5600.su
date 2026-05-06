@@ -1,0 +1,6 @@
+../Core/Src/RotaryEncoder_AS5600.c:72:6:initEncoder	40	static
+../Core/Src/RotaryEncoder_AS5600.c:141:5:readPositionResponse	32	static
+../Core/Src/RotaryEncoder_AS5600.c:180:6:setPositionResponse	32	static
+../Core/Src/RotaryEncoder_AS5600.c:191:6:I2C1_MemRxCpltCallback	16	static
+../Core/Src/RotaryEncoder_AS5600.c:202:6:I2C1_ErrorCallback	16	static
+../Core/Src/RotaryEncoder_AS5600.c:214:20:updateRawAngleCount	80	static
