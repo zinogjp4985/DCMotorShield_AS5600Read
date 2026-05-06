@@ -1,8 +1,36 @@
 # DCMotorShield_AS5600Read
-DCMotor制御シールドのAS5600を読み出す
+
+DCモーター制御シールドのAS5600ロータリーエンコーダーを読み出すSTM32プロジェクトです。  
 ※STM32練習用
 
-Nucleo-F411REにて実行
+## 概要
 
-y2kblogさんのコードを一部流用している。
-https://github.com/y2kblog/DCMotorControlShieldV1_0
+このプロジェクトは、y2kblogさんのDCモーター制御シールドをNucleo-F411REボードに接続し、AS5600磁気ロータリーエンコーダーの角度データをI2C通信で読み出す実験を行っています。  
+y2kblogさんのコードを一部流用しています。  
+[参考リポジトリ](https://github.com/y2kblog/DCMotorControlShieldV1_0)
+
+## ハードウェア
+
+- **マイコンボード**: Nucleo-F411RE (STM32F411RE)
+- **シールド**: y2kblogさんのDCモーター制御シールド (AS5600搭載)
+
+## ソフトウェア
+
+- **プロジェクト名**: AS5600_I2c
+- **機能**: AS5600の角度データをI2Cで読み出し、UARTで出力
+- **言語**: C (STM32 HALライブラリ使用)
+
+## 開発環境
+
+- **IDE**: STM32CubeIDE 2.1.1
+- **ツール**: STM32CubeMX (プロジェクト生成用)
+
+## 使用方法
+
+1. Nucleo-F411REにDCモーター制御シールドを接続します。
+2. STM32CubeIDEでプロジェクトを開き、ビルドしてボードに書き込みます。
+3. UART通信でAS5600の角度データを確認できます。
+
+## ライセンス
+
+このプロジェクトは練習用です。y2kblogさんのコードを流用しているため、元のライセンスを確認してください。
