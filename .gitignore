@@ -67,3 +67,22 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Eclipse specific files
+.metadata/
+.settings/
+.project
+.classpath
+.factorypath
+
+# Build artifacts
+bin/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Optional: Maven/Gradle wrapper
+.gradle/
+.nbattrs
